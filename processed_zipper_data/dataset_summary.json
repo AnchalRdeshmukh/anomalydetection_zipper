@@ -1,0 +1,15 @@
+{
+  "train": {
+    "good": 240
+  },
+  "test": {
+    "good": 32,
+    "broken_teeth": 19,
+    "fabric_border": 17,
+    "fabric_interior": 16,
+    "rough": 17,
+    "split_teeth": 18
+  },
+  "total_train": 240,
+  "total_test": 119
+}

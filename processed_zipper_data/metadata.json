@@ -1,0 +1,43 @@
+{
+  "classes": [
+    "good",
+    "broken_teeth",
+    "fabric_border",
+    "fabric_interior",
+    "rough",
+    "split_teeth"
+  ],
+  "class_to_idx": {
+    "good": 0,
+    "broken_teeth": 1,
+    "fabric_border": 2,
+    "fabric_interior": 3,
+    "rough": 4,
+    "split_teeth": 5
+  },
+  "idx_to_class": {
+    "0": "good",
+    "1": "broken_teeth",
+    "2": "fabric_border",
+    "3": "fabric_interior",
+    "4": "rough",
+    "5": "split_teeth"
+  },
+  "train_counts": {
+    "good": 239,
+    "broken_teeth": 19,
+    "fabric_border": 17,
+    "fabric_interior": 16,
+    "rough": 17,
+    "split_teeth": 18
+  },
+  "class_weights": {
+    "good": 1.1679112707743142,
+    "broken_teeth": 4.1422089199896845,
+    "fabric_border": 4.3790947224552355,
+    "fabric_interior": 4.513867521316947,
+    "rough": 4.3790947224552355,
+    "split_teeth": 4.255715111601235
+  },
+  "total_train_samples": 326
+}

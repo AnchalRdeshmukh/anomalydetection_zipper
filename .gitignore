@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+zipper_env/
+
+# Data files (large datasets)
+data/
+*.tar.xz
+*.zip
+
+# Logs
+*.log
+training.log
+
+# OS files
+.DS_Store
+Thumbs.db
