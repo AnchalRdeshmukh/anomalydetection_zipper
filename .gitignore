@@ -1,22 +1,17 @@
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
 .venv/
-venv/
 zipper_env/
 
-# Data files (large datasets)
+# Large data files
 data/
-*.tar.xz
-*.zip
+processed_zipper_data/train/
+processed_zipper_data/val/
+processed_zipper_data/test/
+*.pth
 
-# Logs
-*.log
-training.log
-
-# OS files
-.DS_Store
-Thumbs.db
+# Keep only essential files
+!processed_zipper_data/final_results.json
+!processed_zipper_data/metadata.json
+!processed_zipper_data/*.png
